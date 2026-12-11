@@ -30,7 +30,7 @@ The chatbot allows users to:
 | VS Code | Development environment |
 
 
-### File descriptions
+### 3. File descriptions
 
 | File | Description |
 |---|---|
